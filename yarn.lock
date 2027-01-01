@@ -3078,9 +3078,9 @@ hmac-drbg@^1.0.1:
     minimalistic-crypto-utils "^1.0.1"
 
 hotkeys-js@^4.0.0:
-  version "4.1.9"
-  resolved "https://registry.yarnpkg.com/hotkeys-js/-/hotkeys-js-4.1.9.tgz#575672b2c895c7ac2b02474a988e8a5f77f4365f"
-  integrity sha512-TQ4uTbGM6Bp7YNPnX2Nyehw318El4ZYKhqXN83gEGzpQy//XXDK7ExiGrYSn9ZX9I7iOk9iD65b2oBYzVkI9yA==
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/hotkeys-js/-/hotkeys-js-4.2.0.tgz#03d4255c1e9b293f3ca03a089487400944d91049"
+  integrity sha512-2rKTzivv4K3qIUrsdiKqyk26nQt5P4LY1o72hZOC1knobI8AFAOl/CmkiZNearV9r9jk/GLD2fzkDcbx9vC6jA==
 
 hsl-regex@^1.0.0:
   version "1.0.0"
